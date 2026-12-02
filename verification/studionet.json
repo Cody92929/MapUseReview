@@ -1,0 +1,123 @@
+{
+  "project": "MapUseReview",
+  "network": "Studionet",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "deployment_method": "GenLayer Studio hosted RPC (GenLayerJS)",
+  "author": "0x7be8bbba47a26b21179b34cb624a478f653321ad",
+  "source_sha256": "3c35fa398c20eb131d6d7344a6052335c155932ec27309866efa8685833a0d52",
+  "transactions": {
+    "deployment": {
+      "hash": "0x6bf325809c51c7e46dc291629ffb3e58c9b99e945d5dc98700ec40e84945f91b",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x6bf325809c51c7e46dc291629ffb3e58c9b99e945d5dc98700ec40e84945f91b",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x58DD35eDA0Eb7dE0d6660a40172df821E022e7a9"
+    },
+    "leaflet-docs": {
+      "hash": "0xc3feba8fa48dc09888b5c84b9b61269eeae961c46ee7e03a3a4a5179dc49dc06",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xc3feba8fa48dc09888b5c84b9b61269eeae961c46ee7e03a3a4a5179dc49dc06",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x58DD35eDA0Eb7dE0d6660a40172df821E022e7a9",
+      "record_id": "ceb05d9a8a3961433e5f70fbe9f595d30c9d4bd3bb00a6b5ffd094c313d2a6d3"
+    },
+    "geopy-docs": {
+      "hash": "0xc6d745ebc984124aa1a84fb9b92a483ce34c96d85ec4856ba39cf61a0a547490",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xc6d745ebc984124aa1a84fb9b92a483ce34c96d85ec4856ba39cf61a0a547490",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0x58DD35eDA0Eb7dE0d6660a40172df821E022e7a9",
+      "record_id": "678fafda4749f71053167ec4856dfa6077a97691108b2d3bd4d8660c851eadcb"
+    }
+  },
+  "reviews": [
+    {
+      "controls": [
+        {
+          "id": "attribution",
+          "quotation": "attribution: '&copy; <a href=\"http://www.openstreetmap.org/copyright\">OpenStreetMap</a>'",
+          "result": "EVIDENCED",
+          "title": "Visible OpenStreetMap attribution"
+        },
+        {
+          "id": "caching",
+          "quotation": "",
+          "result": "NOT_SHOWN",
+          "title": "Tile caching"
+        },
+        {
+          "id": "offline",
+          "quotation": "",
+          "result": "NOT_SHOWN",
+          "title": "No offline prefetch"
+        }
+      ],
+      "digest": "ec5d1aa8c538bb4ae25f1062dcddae02e8449b4909a8753869f5c4504df6cb5b",
+      "evidence": {
+        "excerpt": "{% include frame.html url=\"example-basic.html\" %}\n\nLet's create a map of the center of London with pretty OpenStreetMap tiles. From here on, we'll be working in JS. First we'll initialize the map and set its view to our chosen geographical coordinates and a zoom level:\n\n\tvar map = L.map('map').setView([51.505, -0.09], 13);\n\nBy default (as we didn't pass any options when creating the map instance), all mouse and touch interactions on the map are enabled, and it has zoom and attribution controls.\n\nNote that the `setView` call also returns the map object --- most Leaflet methods act like this when they don't return an explicit value, which allows convenient jQuery-like method chaining.\n\nNext, we'll add a tile layer to add to our map, in this case it's a OpenStreetMap tile layer. Creating a tile layer usually involves setting the [URL template](/reference.html#tilelayer-url-template) for the tile images, the attribution text, and the maximum zoom level of the layer. OpenStreetMap tiles are fine for programming your Leaflet map, but read the [Tile Usage Policy](https://operations.osmfoundation.org/policies/tiles/) of OpenStreetMap if you're going to use the tiles in production.\n\n<pre><code class=\"javascript\">L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {\n\tmaxZoom: 19,\n\tattribution: '&copy; <a href=\"http://www.openstreetmap.org/copyright\">OpenStreetMap</a>'\n}).addTo(map);</code></pre>\n\nMake sure all the code is called after the `div` and `leaflet.js` inclusion. That's it! You have a working Leaflet map now.\n\nIt's worth noting that Leaflet is provider-agnostic, meaning that it doesn't enforce a particular choice of providers for tiles. Also, Leaflet doesn't even contain a single provider-specific line of code, so you're free to use other providers if you need to.\n\nWhenever using anything based on OpenStreetMap, an *attribution* is obligatory as per the [copyright notice](https://www.openstreetmap.org/copyright). Most other tile providers (such as [Mapbox](https://docs.mapbox.com/help/how-mapbox-works/attribution/), [Stamen](http://maps.stamen.com/) or [Thunderforest](https://www.thunderforest.com/terms/)) require an attribution as well. Make sure to give credit where credit is due.",
+        "excerpt_sha256": "03b3e40f3c4711b4087bdd0d0b2555e4f9210f8168f71ccb07470ca15e4ab74b",
+        "file_sha256": "7901eb2bb87763c20ac888a9464bc073895cce70ad7103250b3f56d7e5ba48f1",
+        "first_line": 43,
+        "last_line": 64,
+        "permalink": "https://github.com/Leaflet/Leaflet/blob/d15112c9e8ac339f0f74f563959d0423d291308d/docs/examples/quick-start/index.md",
+        "policy_sha256": "23da0c3ec611defaf4f28bd2ad17752faaf0b7732913485b5d24bb06153c7155",
+        "policy_url": "https://github.com/openstreetmap/owg-website/blob/7146aaae9ba3e2ba5f9623835067916dc71f127e/policies/tiles.md",
+        "raw_url": "https://raw.githubusercontent.com/Leaflet/Leaflet/d15112c9e8ac339f0f74f563959d0423d291308d/docs/examples/quick-start/index.md"
+      },
+      "evidence_sha256": "82ba399d7c6cf37553ac0a2ed6ae844679878e04e4e48288522dff877b2aabb4",
+      "id": "ceb05d9a8a3961433e5f70fbe9f595d30c9d4bd3bb00a6b5ffd094c313d2a6d3",
+      "policy": "mapuse/public-services/2",
+      "reviewer": "0x7be8bbba47a26b21179b34cb624a478f653321ad",
+      "schema": "mapuse/report/1",
+      "service": "tiles",
+      "verdict": "NEEDS_DETAIL"
+    },
+    {
+      "controls": [
+        {
+          "id": "identity",
+          "quotation": "to specify a custom `user_agent` with\n       ``Nominatim(user_agent=\"my-application\")`` or by\n       overriding the default `user_agent`:\n       ``geopy.geocoders.options.default_user_agent = \"my-application\"``.",
+          "result": "EVIDENCED",
+          "title": "Application identification"
+        },
+        {
+          "id": "rate",
+          "quotation": "",
+          "result": "NOT_SHOWN",
+          "title": "Maximum one request per second"
+        },
+        {
+          "id": "autocomplete",
+          "quotation": "",
+          "result": "NOT_SHOWN",
+          "title": "No public API autocomplete"
+        }
+      ],
+      "digest": "7c24af5fb3d33b84672ef42b6f0153cbf00a77f74c167177fd67b97210a2bd95",
+      "evidence": {
+        "excerpt": "\n__all__ = (\"Nominatim\", )\n\n_DEFAULT_NOMINATIM_DOMAIN = 'nominatim.openstreetmap.org'\n_REJECTED_USER_AGENTS = (\n    # Various sample user-agent strings mentioned in docs:\n    \"my-application\",\n    \"my_app/1\",\n    \"my_user_agent/1.0\",\n    \"specify_your_app_name_here\",\n    _DEFAULT_USER_AGENT,\n)\n\n\nclass Nominatim(Geocoder):\n    \"\"\"Nominatim geocoder for OpenStreetMap data.\n\n    Documentation at:\n        https://nominatim.org/release-docs/develop/api/Overview/\n\n    .. attention::\n       Using Nominatim with the default `user_agent` is strongly discouraged,\n       as it violates Nominatim's Usage Policy\n       https://operations.osmfoundation.org/policies/nominatim/\n       and may possibly cause 403 and 429 HTTP errors. Please make sure\n       to specify a custom `user_agent` with\n       ``Nominatim(user_agent=\"my-application\")`` or by\n       overriding the default `user_agent`:\n       ``geopy.geocoders.options.default_user_agent = \"my-application\"``.\n       An exception will be thrown if a custom `user_agent` is not specified.",
+        "excerpt_sha256": "189b4e81d2ad71d56029c2187ca6517e757322d0757fcbfe1e79248c5adc3e78",
+        "file_sha256": "50b2bca0f764a41dcef5cd669200acd0d0474575d8cdb3069055604cc5887661",
+        "first_line": 9,
+        "last_line": 38,
+        "permalink": "https://github.com/geopy/geopy/blob/402cbba8b093e5e3f89c81b902f576d65608a123/geopy/geocoders/nominatim.py",
+        "policy_sha256": "f802152c4c878124f51d6660378d2655438fb91d3e4de3cca5a427ec33ae8576",
+        "policy_url": "https://github.com/openstreetmap/owg-website/blob/7146aaae9ba3e2ba5f9623835067916dc71f127e/policies/nominatim.md",
+        "raw_url": "https://raw.githubusercontent.com/geopy/geopy/402cbba8b093e5e3f89c81b902f576d65608a123/geopy/geocoders/nominatim.py"
+      },
+      "evidence_sha256": "4f9b3a51ae34e5edc616944494d4a5f4160b85da81d67565b049b61033eea286",
+      "id": "678fafda4749f71053167ec4856dfa6077a97691108b2d3bd4d8660c851eadcb",
+      "policy": "mapuse/public-services/2",
+      "reviewer": "0x7be8bbba47a26b21179b34cb624a478f653321ad",
+      "schema": "mapuse/report/1",
+      "service": "nominatim",
+      "verdict": "NEEDS_DETAIL"
+    }
+  ],
+  "briefs": [],
+  "contract_address": "0x58DD35eDA0Eb7dE0d6660a40172df821E022e7a9",
+  "onchain_source_sha256": "3c35fa398c20eb131d6d7344a6052335c155932ec27309866efa8685833a0d52",
+  "studio_url": "https://studio.genlayer.com/contracts?import-contract=0x58DD35eDA0Eb7dE0d6660a40172df821E022e7a9",
+  "explorer_url": "https://explorer-studio.genlayer.com/address/0x58DD35eDA0Eb7dE0d6660a40172df821E022e7a9"
+}

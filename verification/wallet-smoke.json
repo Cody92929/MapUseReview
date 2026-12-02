@@ -1,0 +1,10 @@
+{
+  "app": "MapUseReview",
+  "chain_id": 61999,
+  "contract": "0x58DD35eDA0Eb7dE0d6660a40172df821E022e7a9",
+  "signing": "EIP-1193 browser flow with disposable Studionet signer",
+  "transaction": "0x56d0e1bfbb03f536b3a30a6439a5afaa9dd3e010b2391af42217b81f0fa6228c",
+  "status": "FINALIZED",
+  "explorer_url": "https://explorer-studio.genlayer.com/tx/0x56d0e1bfbb03f536b3a30a6439a5afaa9dd3e010b2391af42217b81f0fa6228c",
+  "report_id": "3b8e155a3a492e36e8aedbfa520b627529cc448728605fa124dbe9fd570b787a"
+}

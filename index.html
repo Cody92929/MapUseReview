@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c342d">
+  <meta name="description" content="Check documented OpenStreetMap integrations against selected public service controls, with verifiable source and policy fingerprints.">
+  <title>MapUse Review | OpenStreetMap service controls</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="/brand.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to integration review</a>
+<header class="top"><div class="frame nav">
+  <a class="brand" href="./"><img src="/brand.png" width="43" height="43" alt=""><span>MapUse Review<small>OSM policy review</small></span></a>
+  <nav aria-label="Workspace"><a href="#decision">Control review</a><a href="#submit">New review</a></nav>
+  <button id="wallet" class="button wallet" type="button">Connect wallet</button>
+</div></header>
+<section class="hero"><div class="frame hero-inner">
+  <div class="hero-copy"><p class="eyebrow">OpenStreetMap / Integration documentation</p><h1>Check the docs before rollout.</h1>
+  <p>Review the exact source lines for a public tile or geocoding integration. See which controls the docs support and what still needs evidence.</p>
+  <a href="#submit" class="button primary hero-action">Review an integration</a></div>
+  <aside class="network">
+    <div class="network-head"><img src="/brand.png" width="52" height="52" alt=""><div><h2>Supported public services</h2><p>OpenStreetMap Foundation policies</p></div></div>
+    <div class="source-ribbon">
+      <a href="https://operations.osmfoundation.org/policies/tiles/" target="_blank" rel="noreferrer"><strong>Standard tiles</strong><small>Raster map service</small></a>
+      <a href="https://operations.osmfoundation.org/policies/nominatim/" target="_blank" rel="noreferrer"><strong>Nominatim</strong><small>Public geocoding</small></a>
+    </div>
+    <p id="network">GenLayer Studionet</p>
+  </aside>
+</div></section>
+<main id="main" class="frame">
+  <p id="message" role="status" class="message" hidden></p>
+  <div id="pending" class="pending" hidden><a id="tx-link" target="_blank" rel="noreferrer">Open transaction</a><button class="button quiet" id="check-status" type="button">Check status</button></div>
+  <section id="decision" class="workspace decision" aria-labelledby="review-title">
+    <header class="section-head"><h2 id="review-title">Control review</h2><button class="button quiet" id="refresh" type="button">Load recent reviews</button></header>
+    <div class="grid">
+      <article class="panel result" id="result"><h3>Select an integration</h3><p>Open a review to inspect its sources and control decisions.</p></article>
+      <aside class="panel list"><div class="list-heading"><h3>Reviewed integrations</h3></div><div id="review-list"></div></aside>
+    </div>
+  </section>
+  <section id="submit" class="workspace form-grid" aria-label="Review a new integration">
+    <form class="panel form" id="review-form">
+      <h2>Review an integration</h2>
+      <label for="service">Public service</label>
+      <select id="service"><option value="tiles">Standard raster tiles</option><option value="nominatim">Public Nominatim</option></select>
+      <label for="permalink">Public GitHub file permalink</label>
+      <input id="permalink" type="url" required placeholder="https://github.com/owner/repo/blob/…/README.md">
+      <div class="form-row">
+        <label for="first">First line<input id="first" type="number" value="1" min="1" max="5000" required></label>
+        <label for="last">Last line<input id="last" type="number" value="20" min="1" max="5000" required></label>
+      </div>
+      <p class="small">Use a full commit SHA and choose up to 40 lines. A wallet is needed to submit a review.</p>
+      <button class="button primary" type="submit" data-write>Review documentation</button>
+    </form>
+    <aside class="panel note">
+      <h3>Open a finalized report</h3>
+      <form id="lookup-form"><label for="report-id">Report ID</label><input id="report-id" autocomplete="off" required placeholder="64-character report ID"><button class="button quiet" type="submit">Find report</button></form>
+      <p class="small">The checks apply to the selected lines and policy revision. Review service behavior separately before rollout.</p>
+    </aside>
+  </section>
+</main>
+<footer class="frame footer"><span>MapUse Review · Documentation evidence</span><a href="https://operations.osmfoundation.org/policies/" target="_blank" rel="noreferrer">OpenStreetMap service policies</a></footer>
+<script type="module" src="/src/app.js"></script>
+</body>
+</html>
